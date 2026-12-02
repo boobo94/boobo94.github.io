@@ -5,7 +5,7 @@ summary: Trying to implement LoyalXpert app, I lost my first customer, he's not 
 categories: startup
 tags: loyalxpert saas
 date: 2024-01-27 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2016/05/24/18/49/suitcase-1412996_1280.jpg
+cover: /images/covers/loyalxpert-first-client-not-answering.webp
 ---
 
 I want to share with you a recent experience I had as a SaaS founder trying to implement my loyalty system app, LoyalXpert, in the market.

@@ -4,7 +4,6 @@ summary: Simple use case of Linode Object storage in NodeJS with AWS-SDK for S3.
 categories: tutorials
 tags: linode s3 aws cloud
 date: 2021-11-15 09:09:09 +0000
-cover: https://www.linode.com/wp-content/uploads/2019/12/hero-objectstorage-email-2048x1075.png
 layout: post
 ---
 

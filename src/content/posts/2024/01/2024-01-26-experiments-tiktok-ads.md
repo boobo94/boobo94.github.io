@@ -5,7 +5,6 @@ summary: Recently tried out TikTok ads for the first time and here are some of m
 categories: startup
 tags: tiktok ads
 date: 2024-01-26 09:09:09 +0000
-cover: https://media.licdn.com/dms/image/D4D22AQE2FD3t85nCeA/feedshare-shrink_800/0/1706041834459?e=1709164800&v=beta&t=NuTDe_fmD28lxfwbiGWVu50JtMzyhx8JBEmBWff94Xs
 ---
 
 I recently tried out TikTok ads for the first time and I wanted to share some of my learnings and challenges with you. 

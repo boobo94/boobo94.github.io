@@ -4,7 +4,7 @@ summary: A curated list of hosting providers collected over the internet that su
 categories: resources
 tags: hosting resources
 date: 2021-11-01 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2021/01/24/20/21/cloud-5946381_1280.jpg
+cover: /images/covers/hosting-providers.webp
 layout: post
 ---
 

@@ -4,7 +4,7 @@ summary: Discover a handpicked selection of indispensable SEO resources, includi
 categories: resources
 tags: seo marketing web
 date: 2024-05-05 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2016/03/09/13/58/online-marketing-1246457_1280.jpg
+cover: /images/covers/seo-resources.webp
 layout: post
 ---
 

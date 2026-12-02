@@ -8,7 +8,7 @@ tags:
   - javascript
   - coordinates
 date: 2021-01-13 09:09:09 +0000
-cover: "https://cdn.pixabay.com/photo/2015/09/05/20/03/globe-924927_960_720.jpg"
+cover: /images/covers/verify-coordinates-point-inside-polygon-js.webp
 redirect_from:
   - /research/verify-coordinates-point-inside-polygon-js/
 ---

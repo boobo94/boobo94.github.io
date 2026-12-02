@@ -4,7 +4,6 @@ summary: During this article, we set out to approach a complete study on the sub
 categories: startup
 tags: aso marketing mobile
 date: 2021-05-21 09:09:09 +0000
-cover: https://cmevo.com/wp-content/uploads/2021/05/promoveaza-aplicatia-mobila.jpg
 canonical_url: https://cmevo.com/blog/promote-mobile-application/
 layout: post
 sitemap: false

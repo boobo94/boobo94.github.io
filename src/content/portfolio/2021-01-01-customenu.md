@@ -2,7 +2,6 @@
 layout: post
 title: Customenu - Digital Menu App for Restaurants
 summary: "Customenu is a Digital menu for restaurants based on QR codes which converts old menus on paper in a digital application"
-cover: https://cmevo.com/wp-content/uploads/2022/08/meniu-digital-customenu-thumb.png
 ---
 
 Let your restaurant, coffee shop, or sweets shop visitors scan a QR code and see your menu with their phones.

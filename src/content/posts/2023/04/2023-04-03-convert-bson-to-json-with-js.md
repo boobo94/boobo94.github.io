@@ -4,7 +4,7 @@ summary: How to convert bson file to json with javascript with a simple script f
 categories: tutorials
 tags: javascript json bson
 date: 2023-04-03 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2017/08/10/08/47/laptop-2620118_1280.jpg
+cover: /images/covers/convert-bson-to-json-with-js.webp
 layout: post
 ---
 

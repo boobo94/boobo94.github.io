@@ -4,7 +4,7 @@ summary: Release digital products under company's brand / website or create an i
 categories: startup
 tags: brand company
 date: 2021-09-15 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2018/08/29/09/12/business-3639453_1280.jpg
+cover: /images/covers/company-vs-individual-brand.webp
 layout: post
 ---
 

@@ -5,7 +5,7 @@ summary: As a SaaS founder, you probably know how important it is to have a clea
 categories: startup
 tags: saas business
 date: 2024-01-05 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2017/11/05/19/41/stadium-2921657_1280.jpg
+cover: /images/covers/target-audience-anyone.webp
 ---
 
 The One Word That Can Ruin Your SaaS Business: Anyone

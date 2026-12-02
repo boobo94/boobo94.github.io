@@ -4,7 +4,7 @@ summary: How to generate hexagons in javascript based on the center point coordi
 categories: tutorials
 tags: javascript map hexagon coordinates
 date: 2023-03-17 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2021/07/12/15/22/hexagon-6406639_1280.jpg
+cover: /images/covers/js-draw-hexagons-coordinates-and-radius.webp
 layout: post
 ---
 

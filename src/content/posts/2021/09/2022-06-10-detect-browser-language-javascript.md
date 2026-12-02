@@ -4,7 +4,6 @@ summary: How to detect the browser language in javascript in just a line of code
 categories: tutorials
 tags: javascript browser language
 date: 2022-06-10 09:09:09 +0000
-cover: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/%C3%86toms_-_Translation.svg/200px-%C3%86toms_-_Translation.svg.png
 layout: post
 ---
 

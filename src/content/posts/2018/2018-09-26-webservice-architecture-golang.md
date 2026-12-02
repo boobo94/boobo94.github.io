@@ -16,7 +16,7 @@ tags:
   - architecture
   - golang
   - models
-cover: https://cdn.pixabay.com/photo/2016/08/05/07/17/laptop-1571702_1280.jpg
+cover: /images/covers/webservice-architecture-golang.webp
 redirect_from:
   - /webservice/webservice-architecture-golang/
 ---

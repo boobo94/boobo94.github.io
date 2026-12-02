@@ -2,7 +2,6 @@
 layout: post
 title: LoyalXpert - loyalty system app
 summary: "Loyalxpert is a user-friendly digital loyalty system app that helps businesses to retain their customers by offering rewards and incentives."
-cover: https://cmevo.com/wp-content/uploads/2024/03/showcase-app.png
 ---
 
 Loyalxpert is a user-friendly digital loyalty system app that helps businesses to retain their customers by offering rewards and incentives.

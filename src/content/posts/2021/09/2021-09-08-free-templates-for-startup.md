@@ -4,7 +4,7 @@ summary: Free HTML templates list for startup. A complete list with free resourc
 categories: resources
 tags: landingpage website
 date: 2024-03-13 09:09:12 +0000
-cover: https://cdn.pixabay.com/photo/2016/08/27/12/06/website-1624028_1280.png
+cover: /images/covers/free-templates-for-startup.webp
 layout: post
 ---
 

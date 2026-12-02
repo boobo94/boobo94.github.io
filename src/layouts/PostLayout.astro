@@ -9,6 +9,7 @@ import TableOfContents from '../components/TableOfContents.astro';
 import { formatDate, readingTime, relatedPosts, type Post } from '../lib/posts';
 import { categoryUrl, postUrl, tagUrl } from '../lib/urls';
 import { site } from '../site.config';
+import { postGraph } from '../lib/schema';
 
 interface Props {
   post: Post;
@@ -22,7 +23,7 @@ const related = relatedPosts(post, all, 4);
 const url = new URL(postUrl(post), site.url).href;
 ---
 
-<BaseLayout title={d.title} description={d.summary} image={d.cover} canonical={d.canonical_url} keywords={d.keywords}>
+<BaseLayout title={d.title} description={d.summary} image={d.cover} canonical={d.canonical_url} keywords={d.keywords} ogType="article" jsonLd={d.canonical_url ? undefined : postGraph(post)}>
   <div class="reading-progress" aria-hidden="true"></div>
 
   <div id="search-container">
@@ -44,6 +45,9 @@ const url = new URL(postUrl(post), site.url).href;
       {d.categories[0] && <span hidden data-pagefind-meta={`category:${d.categories[0]}`}></span>}
 
       <div class="post-meta">
+        <span class="label">by</span>
+        <a href="/about/" rel="author">{site.author}</a>
+        <span class="sep" aria-hidden="true">·</span>
         <span class="label">published</span>
         <time datetime={d.date.toISOString()}>{formatDate(d.date)}</time>
         {
@@ -77,7 +81,7 @@ const url = new URL(postUrl(post), site.url).href;
     <article class="post-content" data-pagefind-body>
       {
         d.cover && (
-          <img src={d.cover} alt="" class="post-cover-img" width="1280" height="720" decoding="async" fetchpriority="high" onerror="this.remove()" />
+          <img src={d.cover} alt={d.coverAlt ?? d.title} class="post-cover-img" width="1280" height="720" decoding="async" fetchpriority="high" onerror="this.remove()" />
         )
       }
       <slot />

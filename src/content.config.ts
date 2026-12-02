@@ -31,6 +31,7 @@ const posts = defineCollection({
     categories: wordList,
     tags: wordList,
     cover: z.string().nullish(),
+    coverAlt: z.string().nullish(),
     redirect_from: stringList,
     canonical_url: z.string().nullish(),
     keywords: z.string().nullish(),

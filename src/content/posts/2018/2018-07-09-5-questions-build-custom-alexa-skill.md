@@ -10,7 +10,7 @@ redirect_from:
   - /ai/2018/07/09/alexa-skill/
   - /ai/5-questions-build-custom-alexa-skill/
   - /tips/5-questions-build-custom-alexa-skill/
-cover: https://cdn.pixabay.com/photo/2020/01/11/18/13/alexa-4758340_1280.jpg
+cover: /images/covers/5-questions-build-custom-alexa-skill.webp
 ---
 
 ## 1. Alexa Skill, where to start from ?

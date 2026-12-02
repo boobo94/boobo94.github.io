@@ -4,7 +4,7 @@ summary: How to download files in Javascript, either you use Vue.js, React, Angu
 categories: tutorials
 tags: javascript nodejs expressjs react angular jquery js vue
 date: 2022-04-12 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2016/11/30/20/58/programming-1873854_1280.png
+cover: /images/covers/download-files-in-js-from-nodejs.webp
 redirect_from: 
 - /webservice/download-files-in-js-from-nodejs/
 layout: post

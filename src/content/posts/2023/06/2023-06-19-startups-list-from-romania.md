@@ -4,7 +4,7 @@ summary: Romania, a hidden gem in Eastern Europe, has become a thriving hub for 
 categories: startup
 tags: startup romania
 date: 2023-06-19 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2015/01/08/18/29/entrepreneur-593361_960_720.jpg
+cover: /images/covers/startups-list-from-romania.webp
 layout: post
 ---
 

@@ -4,7 +4,7 @@ summary: How do you detect Credit card type based on the number using JavaScript
 categories: tutorials
 tags: card number regexp javascript
 date: 2022-04-12 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2016/05/03/12/19/credit-card-1369111_1280.png
+cover: /images/covers/detect-card-type.webp
 layout: post
 ---
 

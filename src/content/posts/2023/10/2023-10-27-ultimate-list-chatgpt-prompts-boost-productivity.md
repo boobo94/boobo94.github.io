@@ -5,7 +5,7 @@ summary: "Discover the ultimate list of ChatGPT prompts designed specifically fo
 categories: resources
 tags: ai chatgpt
 date: 2023-10-27 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2023/02/06/18/30/ai-generated-7772547_1280.jpg
+cover: /images/covers/ultimate-list-chatgpt-prompts-boost-productivity.webp
 # redirect_from: 
 # - /old1-route
 # - /old2-route

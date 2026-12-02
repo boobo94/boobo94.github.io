@@ -4,7 +4,7 @@ summary: There are many types of tests, each with their own purpose that cover s
 categories: resources
 tags: tests resources
 date: 2021-03-21 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2018/06/26/05/08/lab-3498584_1280.jpg
+cover: /images/covers/tests-resources.webp
 layout: post
 ---
 

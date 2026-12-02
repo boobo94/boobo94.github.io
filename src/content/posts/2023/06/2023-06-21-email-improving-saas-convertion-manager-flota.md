@@ -4,7 +4,6 @@ summary: Users subscribe to your SaaS, but don't let the money on your table. He
 categories: startup
 tags: managerflota email
 date: 2023-06-21 09:09:09 +0000
-cover: https://managerflota.ro/images/manager-flota-dashboard.webp
 layout: post
 ---
 

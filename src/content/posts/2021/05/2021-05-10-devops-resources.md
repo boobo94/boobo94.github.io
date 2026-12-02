@@ -4,7 +4,7 @@ summary: This article is a journal about the best resources that I've read about
 categories: resources devops
 tags: devops
 date: 2021-05-10 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2018/03/10/09/49/city-3213676_1280.jpg
+cover: /images/covers/devops-resources.webp
 layout: post
 ---
 

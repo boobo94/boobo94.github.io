@@ -4,6 +4,7 @@ import PostListItem from './PostListItem.astro';
 import Pagination from './Pagination.astro';
 import type { Post } from '../lib/posts';
 import { site } from '../site.config';
+import { homeGraph } from '../lib/schema';
 
 interface Props {
   posts: Post[];
@@ -20,7 +21,7 @@ const description = first
 const heading = first ? site.homeHeading : `Latest posts, page ${page}`;
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} jsonLd={first ? homeGraph : undefined}>
   {
     posts.length > 0 ? (
       <>

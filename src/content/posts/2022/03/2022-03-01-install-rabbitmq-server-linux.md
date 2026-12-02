@@ -4,7 +4,7 @@ summary: How to install rabbitmq-server and erlang in Amazon Linux 2, full tutor
 categories: devops
 tags: rabbitmq linux erlang
 date: 2022-03-01 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2018/05/12/15/16/picnic-3393609_1280.jpg
+cover: /images/covers/install-rabbitmq-server-linux.webp
 layout: post
 ---
 

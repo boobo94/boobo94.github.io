@@ -4,7 +4,7 @@ summary: Zip data from buffer without writing to filesystem with the Node.js and
 categories: tutorials
 tags: nodejs zip
 date: 2021-12-13 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2017/11/15/23/04/zip-2952852_1280.png
+cover: /images/covers/archiver-nodejs-read-buffer.webp
 layout: post
 redirect_from:
 - /webservice/archiver-nodejs-read-buffer/

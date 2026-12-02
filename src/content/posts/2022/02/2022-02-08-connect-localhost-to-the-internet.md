@@ -4,7 +4,7 @@ summary: How to connect your localhost to the internet using a third party tool 
 categories: devops
 tags: localhost port
 date: 2022-02-08 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2018/03/15/16/11/background-3228704_1280.jpg
+cover: /images/covers/connect-localhost-to-the-internet.webp
 layout: post
 redirect_from:
 - /webservice/connect-localhost-to-the-internet/

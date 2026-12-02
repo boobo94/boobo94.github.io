@@ -2,7 +2,6 @@
 layout: post
 title: "Ordine publică: Legi & Amenzi"
 summary: "Be aware of rules, legislation, decisions, articles, ordinances and contraventions of Public Order in Romania with a mobile app."
-cover: https://cmevo.com/wp-content/uploads/2021/03/ordine-publica-aplicatie-mobila-legi-contraventii-amenzi.png
 ---
 
 ## Descriere proiect

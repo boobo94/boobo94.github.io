@@ -4,7 +4,7 @@ summary: Learn how to harness the potential of reverse geocoding with our beginn
 categories: tutorials
 tags: javascript api scrape nodejs
 date: 2023-07-28 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2018/05/30/15/31/globe-3441673_1280.jpg
+cover: /images/covers/api-scrape-reverse-geocoding.webp
 layout: post
 ---
 

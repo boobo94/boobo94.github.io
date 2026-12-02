@@ -8,9 +8,11 @@ interface Props {
   canonical?: string | null;
   keywords?: string | null;
   robots?: string;
+  ogType?: "website" | "article";
+  jsonLd?: object;
 }
 
-const { title, description, image, canonical, keywords, robots } = Astro.props;
+const { title, description, image, canonical, keywords, robots, ogType = "website", jsonLd } = Astro.props;
 const pageTitle = title ?? site.title;
 const desc = description || site.description;
 const pageUrl = new URL(Astro.url.pathname, site.url).href;
@@ -28,10 +30,11 @@ const ogImage = new URL(image || site.defaultImage, site.url).href;
   <link rel="canonical" href={canonical || pageUrl} />
   <link rel="alternate" type="application/rss+xml" title={`RSS Feed for ${site.title}`} href="/feed.xml" />
   <link rel="sitemap" href="/sitemap-index.xml" />
+  {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />}
 
   <!-- Open Graph -->
   <meta property="og:locale" content={site.text.ogLocale} />
-  <meta property="og:type" content="article" />
+  <meta property="og:type" content={ogType} />
   <meta property="og:title" content={pageTitle} />
   <meta property="og:description" content={desc} />
   <meta property="og:url" content={pageUrl} />

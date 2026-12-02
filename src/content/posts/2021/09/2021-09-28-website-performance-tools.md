@@ -4,7 +4,7 @@ summary: Are you looking for a tool to test your website performance? Neither I,
 categories: tools
 tags: website speed
 date: 2021-09-28 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2014/02/06/10/43/road-259815_1280.jpg
+cover: /images/covers/website-performance-tools.webp
 layout: post
 ---
 

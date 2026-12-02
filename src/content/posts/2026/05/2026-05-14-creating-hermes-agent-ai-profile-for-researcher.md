@@ -7,7 +7,6 @@ redirect_from:
 - /research,/tools,/tutorials/creating-hermes-agent-ai-profile-for-researcher/
 tags: hermes, gemma4, ollama, ai-agents, research
 date: 2026-05-14 00:00:00 +0000
-cover: https://tse4.mm.bing.net/th/id/OIG1.sGUky.3a012Ess9NN72F?pid=ImgGn
 # redirect_from:
 # - /old1-route
 # - /old2-route

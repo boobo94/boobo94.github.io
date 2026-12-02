@@ -11,7 +11,7 @@ const items = (await getCollection('portfolio')).sort((a, b) => a.id.localeCompa
       <article class="portfolio-item panel">
         {item.data.cover && (
           <div class="cover">
-            <img src={item.data.cover} alt="" loading="lazy" decoding="async" onerror="this.parentElement.remove()" />
+            <img src={item.data.cover} alt={`${item.data.title} logo`} loading="lazy" decoding="async" onerror="this.parentElement.remove()" />
           </div>
         )}
         <h3>

@@ -4,7 +4,6 @@ summary: Step by step guide about how you can backup daily MongoDB using AWS CLI
 categories: devops
 tags: mongodb ubuntu servers awscli s3
 date: 2021-02-08 09:09:09 +0000
-cover: https://universo-digital.net/wp-content/uploads/2016/10/mongodb-backupsl.jpg
 layout: post
 ---
 

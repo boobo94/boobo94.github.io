@@ -4,7 +4,7 @@ summary: How to generate random hex colors in Javascript? I've created a very si
 categories: resources
 tags: library js
 date: 2021-11-29 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2018/03/24/08/56/colorful-3256055_1280.jpg
+cover: /images/covers/random-color-js-library.webp
 layout: post
 ---
 

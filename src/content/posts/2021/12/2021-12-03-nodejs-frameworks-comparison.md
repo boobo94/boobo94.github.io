@@ -4,7 +4,7 @@ summary: "Seven Node.js frameworks for web apps compared, including Total.js, Ne
 categories: research
 tags: nodejs javascript framework comparison
 date: 2021-12-03 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2021/07/31/08/22/network-6511448_1280.jpg
+cover: /images/covers/nodejs-frameworks-comparison.webp
 layout: post
 redirect_from:
 - /webservice/nodejs-frameworks-comparison/

@@ -5,7 +5,6 @@ summary: People don’t care about you, until they know you care about them. The
 categories: abstract
 tags: bustiness customer
 date: 2024-01-14 09:09:09 +0000
-cover: https://media.licdn.com/dms/image/D4D22AQHUGeR5nuDm0w/feedshare-shrink_2048_1536/0/1705098142285?e=1707955200&v=beta&t=ociTbpuoHuU-gsoRm4IdvsKiLhPrxqnfIRuUsejykmQ
 ---
 
 People don’t care about you, until they know you care about them.

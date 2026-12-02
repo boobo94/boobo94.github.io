@@ -9,7 +9,7 @@ tags:
 - postgres
 - cronjob
 date: 2021-01-22 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2015/09/09/17/55/usb-932180_960_720.jpg
+cover: /images/covers/backup-postgres-on-linux.webp
 ---
 
 

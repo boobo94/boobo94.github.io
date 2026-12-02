@@ -4,7 +4,7 @@ summary: You don't need a macbook pro to be a pro! You need a laptop and interne
 categories: abstract
 tags: skills laptop computer
 date: 2022-06-07 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2021/08/04/13/06/software-developer-6521720_1280.jpg
+cover: /images/covers/no-macbook-pro-to-be-a-pro.webp
 layout: post
 ---
 

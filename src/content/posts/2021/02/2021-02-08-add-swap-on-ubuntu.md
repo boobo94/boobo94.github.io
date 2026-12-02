@@ -4,7 +4,7 @@ summary: Swap uses hard disk space memory (swap space) to store information from
 categories: devops
 tags: devops ubuntu swap
 date: 2021-02-08 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2021/07/09/17/46/digitization-6399666_1280.jpg
+cover: /images/covers/add-swap-on-ubuntu.webp
 layout: post
 ---
 

@@ -4,7 +4,7 @@ summary: A simple how to guide to use git clone of a private repository inside d
 categories: devops
 tags: docker nodejs vuejs
 date: 2022-06-24 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2021/05/21/17/30/ship-6271649_1280.jpg
+cover: /images/covers/git-clone-private-repo-in-docker.webp
 layout: post
 ---
 

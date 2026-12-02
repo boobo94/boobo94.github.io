@@ -4,7 +4,7 @@ summary: A curated list of all resources that I personally find interesting to s
 categories: resources
 tags: developer
 date: 2026-01-24 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2017/10/10/21/48/filmmaker-2838932_1280.jpg
+cover: /images/covers/free-resources-developer-career.webp
 layout: post
 ---
 

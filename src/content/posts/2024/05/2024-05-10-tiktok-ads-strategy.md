@@ -5,7 +5,6 @@ summary: Here's a short tutorial from my disrupting strategy of doing Tiktok Ads
 categories: startup
 tags: saas tiktok ads
 date: 2024-05-10 09:09:09 +0000
-cover: https://tse4.mm.bing.net/th/id/OIG1.sGUky.3a012Ess9NN72F?pid=ImgGn
 ---
 
 Requirements:

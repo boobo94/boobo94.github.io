@@ -4,7 +4,7 @@ summary: Learn how to determine the size of a SQL table with this informative gu
 categories: tutorials
 tags: postgresql sql
 date: 2023-08-08 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2018/09/20/09/05/assassin-3690300_1280.jpg
+cover: /images/covers/sql-table-size.webp
 layout: post
 ---
 

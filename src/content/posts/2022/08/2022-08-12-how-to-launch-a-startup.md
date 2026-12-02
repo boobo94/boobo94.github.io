@@ -4,7 +4,7 @@ summary: Are you curious how to launch a startup in the fast and effective way? 
 categories: startup
 tags: launch
 date: 2023-04-24 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2021/10/26/19/44/field-6745014_1280.jpg
+cover: /images/covers/how-to-launch-a-startup.webp
 redirect_from:
   - /startup/free-ideas-for-the-next-startup/
   - /startup/google-graveyard-projects/

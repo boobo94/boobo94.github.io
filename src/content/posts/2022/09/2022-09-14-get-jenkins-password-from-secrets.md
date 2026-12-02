@@ -4,7 +4,7 @@ summary: How to get your Jenkins passwords from your secrets credentials. Follow
 categories: tutorials
 tags: jenkins password credentials secrets ssh private key
 date: 2022-09-14 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2018/05/11/12/59/phishing-3390518_1280.jpg
+cover: /images/covers/get-jenkins-password-from-secrets.webp
 layout: post
 redirect_from:
   - /category/get-jenkins-password-from-secrets/

@@ -4,7 +4,7 @@ summary: How to auto-restart Mongodb in Linux AMI or Ubuntu in case of crash whe
 categories: devops
 tags: linux mongodb
 date: 2022-02-24 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2019/06/27/19/34/boy-4302994_1280.jpg
+cover: /images/covers/autorestart-mongodb-systemctl-service.webp
 layout: post
 ---
 

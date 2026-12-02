@@ -5,7 +5,7 @@ summary: Discover the keys to success in the car alert app market. Learn how to 
 categories: startup
 tags: idea validation startup
 date: 2023-10-01 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2016/03/27/16/24/holidays-1283014_1280.jpg
+cover: /images/covers/car-alerts-idea-validation.webp
 # redirect_from: 
 # - /old1-route
 # - /old2-route

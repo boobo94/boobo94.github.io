@@ -5,7 +5,7 @@ summary: How to deal with client requests in Saas which are seeing only their in
 categories: startup
 tags: saas client
 date: 2024-01-28 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2017/08/10/03/47/guy-2617866_1280.jpg
+cover: /images/covers/deal-with-client-requests-in-saas.webp
 ---
 
 As a SaaS founder, I often face the challenge of balancing the needs and requests of different clients. Sometimes, a client may ask for a feature that would add some complexity to our product, and that may not be aligned with our vision or the best interests of our community.

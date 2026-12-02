@@ -9,7 +9,7 @@ tags:
 - javascript
 - apache
 - linux
-cover: https://cdn.pixabay.com/photo/2017/06/14/16/20/network-2402637_960_720.jpg
+cover: /images/covers/serve-js-with-apache.webp
 ---
 
 To serve a JavaScript build with Apache is a very simple task and today I want to present you a very simple way of achieving that.

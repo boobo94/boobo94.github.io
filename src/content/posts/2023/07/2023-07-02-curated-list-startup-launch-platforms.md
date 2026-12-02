@@ -4,7 +4,7 @@ summary: Do you wanna launch grandiosely your startup? Get a list of platforms w
 categories: startup
 tags: products startup launch
 date: 2023-07-02 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2018/04/07/17/26/startup-3299033_1280.jpg
+cover: /images/covers/curated-list-startup-launch-platforms.webp
 layout: post
 ---
 

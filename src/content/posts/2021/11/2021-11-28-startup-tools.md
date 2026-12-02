@@ -4,7 +4,7 @@ summary:  Are you a startup founder and are you looking for startup tools like i
 categories: startup
 tags: tools startup
 date: 2022-03-30 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2016/11/21/13/35/tools-1845426_1280.jpg
+cover: /images/covers/startup-tools.webp
 layout: post
 ---
 

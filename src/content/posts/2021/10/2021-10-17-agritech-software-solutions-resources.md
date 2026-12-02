@@ -4,7 +4,7 @@ summary: Below you can find a list of interesting articles about software techno
 categories: research
 tags: agro software
 date: 2021-10-17 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2018/02/02/15/35/outdoor-3125692_1280.jpg
+cover: /images/covers/agritech-software-solutions-resources.webp
 layout: post
 ---
 

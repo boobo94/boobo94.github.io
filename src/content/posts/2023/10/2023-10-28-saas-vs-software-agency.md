@@ -5,7 +5,7 @@ summary: Discover the key differences between SaaS and Software Agencies to make
 categories: startup
 tags: saas agency software business
 date: 2023-10-28 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2023/09/22/21/44/ai-generated-8269785_1280.png
+cover: /images/covers/saas-vs-software-agency.webp
 # redirect_from: 
 # - /old1-route
 # - /old2-route

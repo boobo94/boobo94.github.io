@@ -4,7 +4,7 @@ summary: Opensource Object Storage with Minio using Docker. An alternative to AW
 categories: resources
 tags: object storage s3 docker
 date: 2022-03-12 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2014/09/11/22/00/dock-441989_1280.jpg
+cover: /images/covers/opensource-object-storage-server.webp
 layout: post
 ---
 

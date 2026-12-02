@@ -5,7 +5,6 @@ summary: After half year, LoyalXpert, the loyalty system builder for coffee shop
 categories: startup
 tags: loyalxpert startup fail
 date: 2024-07-01 09:09:09 +0000
-cover: https://cmevo.com/wp-content/uploads/2024/03/showcase-app.png
 ---
 
 My cat broke my business, by closing the server of my SaaS app LoyalXpert and you can see it in the video:

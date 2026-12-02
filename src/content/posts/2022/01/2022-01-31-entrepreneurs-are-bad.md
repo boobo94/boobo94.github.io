@@ -4,7 +4,7 @@ summary: Entrepreneurs are bad, entrepreneurs are evil, the boss is a bad guy, w
 categories: startup
 tags: startup entrepreneurs story
 date: 2022-01-31 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2015/07/20/12/57/ambassador-852766_1280.jpg
+cover: /images/covers/entrepreneurs-are-bad.webp
 layout: post
 ---
 

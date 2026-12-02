@@ -4,7 +4,7 @@ summary: How to check DNS propagation? Did you changed the DNS records recently 
 categories: devops
 tags: dns propagation
 date: 2022-03-15 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2020/03/26/10/58/norway-4970080_1280.jpg
+cover: /images/covers/dns-propagation-check.webp
 layout: post
 ---
 

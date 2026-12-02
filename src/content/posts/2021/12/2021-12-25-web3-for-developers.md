@@ -4,7 +4,7 @@ summary: Web3 for developers - a list with articles, video materials, and resour
 categories: research
 tags: web web3 resources tutorials
 date: 2021-12-25 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2016/11/05/13/54/travel-1800268_1280.jpg
+cover: /images/covers/web3-for-developers.webp
 layout: post
 redirect_from:
 - /blockchain/web3-for-developers/

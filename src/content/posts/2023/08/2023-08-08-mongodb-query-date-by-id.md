@@ -4,7 +4,7 @@ summary: Query date by _id in mongodb. Straighforward guide to solve your issue 
 categories: tutorials
 tags: mongodb query
 date: 2023-08-08 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2023/08/03/14/14/night-8167272_1280.jpg
+cover: /images/covers/mongodb-query-date-by-id.webp
 layout: post
 ---
 

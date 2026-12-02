@@ -168,6 +168,12 @@
     display: none;
   }
 
+  // Hint that more categories sit off-screen on narrow viewports.
+  @media (max-width: 760px) {
+    padding-inline-end: 2.5rem;
+    mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent);
+  }
+
   span {
     color: var(--term-dim);
     margin-right: 0.35rem;

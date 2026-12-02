@@ -4,7 +4,7 @@ summary: Let's update the Nginx version on AMI Linux in few steps. I'll show you
 categories: devops
 tags: nginx ami linux update
 date: 2021-12-07 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2013/11/15/13/57/road-210913_1280.jpg
+cover: /images/covers/update-nginx-ami-linux.webp
 layout: post
 ---
 

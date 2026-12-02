@@ -5,7 +5,7 @@ summary: Explore a curated collection of the finest free AI art tools, designed 
 categories: resources
 tags: ai tools
 date: 2023-11-06 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2023/10/30/05/02/ai-generated-8351760_1280.png
+cover: /images/covers/free-ai-tools.webp
 ---
 
 Explore the top-notch AI art tools that are completely free and perfect for unleashing your creativity in your upcoming masterpiece.

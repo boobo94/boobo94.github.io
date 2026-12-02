@@ -4,7 +4,7 @@ summary: "Apply cool effects and filters to your photos in a free online editor.
 categories: tools
 tags: image editor tools effects
 date: 2023-08-28 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2018/07/30/23/20/editor-3573850_1280.jpg
+cover: /images/covers/free-online-editor-with-cool-effects.webp
 layout: post
 ---
 

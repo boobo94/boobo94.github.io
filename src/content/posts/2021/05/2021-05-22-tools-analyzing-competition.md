@@ -4,7 +4,7 @@ summary: Before knowing where your business stands, you should look at the marke
 categories: startup resources
 tags: startup competition analysis seo
 date: 2023-08-29 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2018/03/27/12/16/analytics-3265840_960_720.jpg
+cover: /images/covers/tools-analyzing-competition.webp
 layout: post
 ---
 

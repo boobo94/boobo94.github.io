@@ -4,7 +4,6 @@ summary: Manager Flota idea validation thread. Manage the car hailing business i
 categories: startup
 tags: idea validation business
 date: 2023-03-25 09:09:09 +0000
-cover: https://cmevo.com/wp-content/uploads/2023/08/manager-flota-thumbnail-meta.jpg
 layout: post
 ---
 

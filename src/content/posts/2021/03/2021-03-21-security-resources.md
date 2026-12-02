@@ -4,7 +4,7 @@ summary: Server Security Best Practices. Server Security Tips – Secure Your Se
 categories: resources
 tags: security resources
 date: 2021-03-21 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2017/10/31/09/55/fingerprint-2904774_1280.jpg
+cover: /images/covers/security-resources.webp
 layout: post
 redirect_from: 
 - /tips/webservice/2018/04/05/OWASP/

@@ -4,7 +4,7 @@ summary: A complete list of mockup resources for your next project or startup. F
 categories: resources
 tags: mockup tools
 date: 2021-10-17 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2015/05/28/14/53/ux-788002_1280.jpg
+cover: /images/covers/mockup-tools.webp
 layout: post
 redirect_from: 
 - /tools/mockup-tools/

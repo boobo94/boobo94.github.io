@@ -4,7 +4,6 @@ summary: Sometimes you need to grant permissions to someone else and maybe you d
 categories: devops
 tags: security amazon ec2 ssh aws
 date: 2021-02-01 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2017/06/23/19/16/woman-2435605_1280.jpg
 layout: post
 ---
 

@@ -4,7 +4,6 @@ summary: A complete list with VSCode extensions that I use daily for my work env
 categories: resources
 tags: vscode settings
 date: 2021-12-13 09:09:09 +0000
-cover: https://code.visualstudio.com/assets/home/home-screenshot-mac-lg-2x.png
 layout: post
 redirect_from:
   - /tips/vscode-extensions/

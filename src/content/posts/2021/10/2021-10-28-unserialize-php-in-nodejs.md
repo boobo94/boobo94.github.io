@@ -4,7 +4,7 @@ summary: Unserialize is an opinionated function from PHP. Here you'll learn how 
 categories: tutorials
 tags: nodejs js
 date: 2021-10-28 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2017/11/16/09/32/matrix-2953869_1280.jpg
+cover: /images/covers/unserialize-php-in-nodejs.webp
 layout: post
 ---
 

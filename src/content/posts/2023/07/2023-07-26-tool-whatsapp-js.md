@@ -4,7 +4,6 @@ summary: "Automate WhatsApp with ease using Whatsapp-web.js, a NodeJS client lib
 categories: tools
 tags: javascript tools
 date: 2023-10-20 09:09:09 +0000
-cover: https://wwebjs.dev/logo.png
 layout: post
 ---
 

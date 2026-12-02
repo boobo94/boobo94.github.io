@@ -4,7 +4,7 @@ summary: SaaS platforms are hard when you build for a small niche. We debate a c
 categories: startup
 tags: saas startup
 date: 2023-06-11 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2016/10/10/14/44/train-1728537_1280.jpg
+cover: /images/covers/saas-not-worthy-small-niches.webp
 layout: post
 ---
 

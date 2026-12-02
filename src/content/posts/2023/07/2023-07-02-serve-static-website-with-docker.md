@@ -4,7 +4,7 @@ summary: Are you ready to launch your static website with HTML, Docker and Nginx
 categories: devops
 tags: docker
 date: 2023-01-01 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2021/05/29/09/12/container-port-6292881_1280.jpg
+cover: /images/covers/serve-static-website-with-docker.webp
 layout: post
 ---
 

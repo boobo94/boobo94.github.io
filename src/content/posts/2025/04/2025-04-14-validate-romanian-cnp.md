@@ -5,12 +5,13 @@ summary: "Check if a Romanian CNP (Cod Numeric Personal) is valid in seconds: a 
 categories: tools
 tags: javascript validation
 date: 2025-04-13 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2017/08/18/00/40/successful-2653403_1280.jpg
+cover: /images/covers/validate-romanian-cnp.webp
 ---
 
 <h2>Validate CNP (Cod Numeric Personal)</h2>
-<input type="text" id="cnpInput" placeholder="Introduceți CNP-ul" maxlength="13" />
-<button onclick="validateCNP()">Verifică</button>
+<label for="cnpInput">Enter a 13-digit CNP / Introduceți CNP-ul</label><br />
+<input type="text" id="cnpInput" inputmode="numeric" placeholder="e.g. 1960129460018" maxlength="13" />
+<button onclick="validateCNP()">Check CNP / Verifică</button>
 
 <div id="result"></div>
 

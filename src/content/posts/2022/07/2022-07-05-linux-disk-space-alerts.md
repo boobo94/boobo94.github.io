@@ -4,7 +4,7 @@ summary: Linux disk space alerts. Check your space and be responsible with your 
 categories: tools
 tags: linux discord
 date: 2022-07-05 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2016/02/14/20/03/open-hard-drive-1200075_1280.jpg
+cover: /images/covers/linux-disk-space-alerts.webp
 layout: post
 ---
 

@@ -4,7 +4,7 @@ summary: I created an antiatomic bunker list in Romania shared on GitHub repo in
 categories: resources
 tags: github repo
 date: 2022-03-11 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2017/08/10/00/23/gang-2616414_1280.jpg
+cover: /images/covers/bunker-list-romania.webp
 layout: post
 ---
 

@@ -5,7 +5,7 @@ summary: "Check whether a Romanian company CIF (CUI) has a valid format and cont
 categories: tools
 tags: cif js romanian romania company
 date: 2025-04-13 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2022/09/24/16/27/audit-7476720_1280.png
+cover: /images/covers/validate-cif-romanian-company-js.webp
 ---
 
 CIF is the tax identification code is a numeric code that constitutes the unique identification code for a trader. It is also known as the fiscal code or unique identification code. Until January 1, 2007, it was called the Unique Registration Code (CUI).

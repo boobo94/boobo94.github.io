@@ -6,7 +6,7 @@ import { site } from '../site.config';
 
 const abs = (path: string) => new URL(path, site.url).href;
 const link = (title: string, path: string, note?: string | null) =>
-  `- [${title}](${abs(path)})${note ? `: ${note.replace(/\s+/g, ' ').trim()}` : ''}`;
+  `- [${title.replace(/([[\]])/g, '\\$1')}](${abs(path)})${note ? `: ${note.replace(/\s+/g, ' ').trim()}` : ''}`;
 
 export async function GET() {
   // Posts whose canonical lives on another site are left out, as in the sitemap.

@@ -5,7 +5,7 @@ summary: Chatbots for your website
 categories: tools
 tags: chatbot tools
 date: 2023-10-27 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2023/10/19/18/11/ai-generated-8327377_1280.png
+cover: /images/covers/chatbots-tools-for-websites.webp
 # redirect_from:
 # - /old1-route
 # - /old2-route

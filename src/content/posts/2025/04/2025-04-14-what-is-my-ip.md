@@ -5,7 +5,7 @@ summary: Discover your IP address over the internet
 categories: tools
 tags: ip
 date: 2025-04-13 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2017/04/23/19/30/earth-2254769_1280.jpg
+cover: /images/covers/what-is-my-ip.webp
 ---
 
 <div id="ipaddress">Finding your IP address...</div>

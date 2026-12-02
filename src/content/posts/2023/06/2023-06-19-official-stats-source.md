@@ -4,7 +4,7 @@ summary: This is a short lists of stats made be trusted institution or authoriti
 categories: resources
 tags: resources startup
 date: 2023-06-19 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2017/09/25/17/10/chart-2785864_960_720.jpg
+cover: /images/covers/official-stats-source.webp
 layout: post
 ---
 

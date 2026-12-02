@@ -4,7 +4,7 @@ summary: "Discover Manager Livrari: Your all-in-one solution for streamlining fo
 categories: startup
 tags: food delivery
 date: 2023-09-28 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2022/04/11/18/03/food-delivery-service-7126334_960_720.jpg
+cover: /images/covers/manager-livrari.webp
 layout: post
 ---
 

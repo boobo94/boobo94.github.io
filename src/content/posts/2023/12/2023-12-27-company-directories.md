@@ -5,7 +5,7 @@ summary: A curated list of Romanian company directories and lookup tools for bus
 categories: resources
 tags: business directory
 date: 2023-12-27 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2023/03/15/20/48/robots-7855433_1280.jpg
+cover: /images/covers/company-directories.webp
 ---
 
 You have come to the right place if you are looking for useful and interesting company directories.

@@ -4,7 +4,7 @@ summary: What I learned to never do in a presentation meeting. I had a very bad 
 categories: startup
 tags: startup
 date: 2022-05-04 09:09:09 +0000
-cover: https://cdn.pixabay.com/photo/2017/03/28/12/11/chairs-2181960_1280.jpg
+cover: /images/covers/lessons-from-bad-meeting.webp
 layout: post
 ---
 
