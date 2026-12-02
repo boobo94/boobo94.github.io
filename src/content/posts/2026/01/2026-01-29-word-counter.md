@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Word and Character Counter
-summary: A simple tool to count words and characters from a text area.
+title: "Word Counter: Free Online Word and Character Count"
+summary: "Paste or type text to count words and characters instantly. A free online word counter, no sign-up needed."
 # Available categories: abstract, devops, research, resources, startup, tools, tutorials
 categories: tools
 tags: javascript

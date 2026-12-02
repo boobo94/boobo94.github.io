@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Validate Romanian CNP
-summary: How to validate the Romanian CNP with a JS function
+title: "Romanian CNP Check Online: Free CNP Validator"
+summary: "Check if a Romanian CNP (Cod Numeric Personal) is valid in seconds: a free online validator for the 13-digit format and control digit, algorithm explained."
 categories: tools
 tags: javascript validation
 date: 2025-04-13 09:09:09 +0000
@@ -13,6 +13,8 @@ cover: https://cdn.pixabay.com/photo/2017/08/18/00/40/successful-2653403_1280.jp
 <button onclick="validateCNP()">Verifică</button>
 
 <div id="result"></div>
+
+> **Checking a Romanian work permit?** This tool only confirms that a CNP is correctly formed: 13 digits, a valid first digit and a matching control digit. It cannot tell you whether the number belongs to a real person, or whether a work permit or residence permit is valid. Only the General Inspectorate for Immigration ([IGI](https://igi.mai.gov.ro/)) can confirm the status of a permit.
 
 ## 🔍 How the Romanian CNP (Cod Numeric Personal) Is Validated
 

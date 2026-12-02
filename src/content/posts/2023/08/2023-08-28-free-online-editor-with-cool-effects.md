@@ -1,6 +1,6 @@
 ---
-title: Free Online Photo Editor with Cool Effects | Edit Images Easily
-summary: Transform your images with our free online photo editor with cool effects. Add filters, adjust colors, and apply creative enhancements. Edit your photos easily and make them stand out.
+title: "Free Online Photo Editor with Cool Effects, No Sign-up"
+summary: "Apply cool effects and filters to your photos in a free online editor. Upload an image, adjust colors and download the result, no sign-up needed."
 categories: tools
 tags: image editor tools effects
 date: 2023-08-28 09:09:09 +0000

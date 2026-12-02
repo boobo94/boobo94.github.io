@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Optimizing Gemma 4 and Claude CLI for Macbook PRO M2,M3,M4,M5 Pro or Max
-summary: A guide to the most optimized configuration for running Gemma 4 and Claude CLI on M2 Max Macs.
+title: "Faster Ollama on MacBook Pro M2-M5: Gemma 4 + Claude CLI"
+summary: "The Ollama and Gemma 4 settings I use to speed up local inference with Claude CLI on MacBook Pro M2 to M5, Pro and Max."
 categories: ai
 tags: gemma4 claude-cli ollama m2-max
 date: 2026-04-21 09:00:00 +0000

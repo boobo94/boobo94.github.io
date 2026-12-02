@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Validating CIF for Romanian Company in JS
-summary: Validate CIF for Romanian companies in JS. Easily verify company information with our user-friendly tool. Ensure accuracy and reliability.
+title: "Romanian CIF/CUI Validator: Check a Company Tax Code Online"
+summary: "Check whether a Romanian company CIF (CUI) has a valid format and control digit, free and online, plus the JavaScript function that validates it."
 categories: tools
 tags: cif js romanian romania company
 date: 2025-04-13 09:09:09 +0000

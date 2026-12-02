@@ -1,7 +1,7 @@
 ---
 layout: post
-title: How to install Kali Linux in UTM Virtual Machine on M2 Macbook
-summary: How I installed a UTM virtual machine with Kali Linux on a Macbook PRO M2 chip
+title: "Install Kali Linux on an M2 Mac with UTM: Step-by-Step"
+summary: "How I installed Kali Linux in a UTM virtual machine on an Apple Silicon M2 MacBook Pro, step by step."
 categories: tutorials
 tags: linux kali vm utm
 date: 2024-08-22 09:09:09 +0000
