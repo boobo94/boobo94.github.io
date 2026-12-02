@@ -36,6 +36,25 @@ function inSitemap(page) {
   return !canonical || canonical === page;
 }
 
+// Tag archives and /pageN/ listings are thin duplicates of the posts; keep
+// them out of the sitemap so it lists real content only.
+function isListing(page) {
+  return /\/(tags\/[^/]+|page\d+)\/$/.test(page);
+}
+
+// lastmod from the post's own dates (updated, else published), read from the
+// built page header, so it doesn't change on every deploy.
+function withLastmod(item) {
+  const path = item.url.slice(site.length).replace(/^\//, '');
+  try {
+    const html = readFileSync(new URL(`${path}index.html`, outDir), 'utf8');
+    const meta = html.match(/class="post-meta">([\s\S]*?)<\/div>/)?.[1] ?? '';
+    const dates = [...meta.matchAll(/<time datetime="([^"]+)"/g)].map((m) => m[1]);
+    if (dates.length) item.lastmod = dates[dates.length - 1];
+  } catch {}
+  return item;
+}
+
 export default defineConfig({
   site,
   trailingSlash: 'always',
@@ -57,6 +76,6 @@ export default defineConfig({
   integrations: [
     mdx(),
     icon(),
-    sitemap({ filter: inSitemap }),
+    sitemap({ filter: (page) => !isListing(page) && inSitemap(page), serialize: withLastmod }),
   ],
 });

@@ -18,6 +18,8 @@ export async function getStaticPaths() {
 }
 
 const { tag, posts } = Astro.props;
+// Tags with only one or two posts are thin duplicates of those posts: keep them
+// browsable but out of the index (they are also left out of the sitemap).
 ---
 
 <ListPage
@@ -25,4 +27,5 @@ const { tag, posts } = Astro.props;
   prompt={`grep -r "#${tag}" ./posts/`}
   description={`${posts.length} post${posts.length !== 1 ? 's' : ''} tagged with ${tag}`}
   posts={posts}
+  robots={posts.length < 3 ? 'noindex, follow' : undefined}
 />

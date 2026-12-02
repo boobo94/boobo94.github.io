@@ -12,16 +12,26 @@ interface Props {
 }
 
 const { posts, page, totalPages } = Astro.props;
+const first = page === 1;
+const title = first ? site.homeTitle : `${site.title} - Page ${page}`;
+const description = first
+  ? site.description
+  : `Older posts, page ${page} of ${totalPages}: DevOps tutorials, AI tooling, startup lessons and free tools from Bogdan Militaru.`;
+const heading = first ? site.homeHeading : `Latest posts, page ${page}`;
 ---
 
-<BaseLayout title={page > 1 ? `${site.title} - Page ${page}` : undefined}>
+<BaseLayout title={title} description={description}>
   {
     posts.length > 0 ? (
       <>
-        <p class="prompt">
-          <span class="sym">$</span>blog --latest
-          <span class="dim">// page {page} of {totalPages}</span>
-        </p>
+        <header class="term-panel list-header">
+          <p class="prompt">
+            <span class="sym">$</span>blog --latest
+            <span class="dim">// page {page} of {totalPages}</span>
+          </p>
+          <h1 class="list-title">{heading}</h1>
+          {first && <p class="list-desc">// {site.homeIntro}</p>}
+        </header>
         <div class="post-list" id="search-container" data-list>
           {posts.map((post) => (
             <PostListItem post={post} />

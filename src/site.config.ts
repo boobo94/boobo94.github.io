@@ -4,7 +4,11 @@ export const site = {
   email: "militaru.bogdanalexandru@gmail.com",
   author: "Bogdan Alexandru Militaru",
   description:
-    "Discover more about me. Learn about web, technology, web services, artificial intelligence, servers, cloud, amazon, alexa skills, tutorials. Check it now!",
+    "Notes from a SaaS founder and software engineer: DevOps tutorials, AI tooling, startup lessons and free browser tools.",
+  // Homepage only: <title>, visible H1 and intro line.
+  homeTitle: "Why Boobo | Bogdan Militaru: SaaS, DevOps and AI Notes",
+  homeHeading: "Notes on building SaaS, DevOps and AI tools",
+  homeIntro: "Bogdan Militaru, software engineer and SaaS founder. Tutorials, startup lessons and small free tools.",
   url: "https://whyboobo.com",
   ga4Id: "G-185H7Z3199",
   postsPerPage: 5,

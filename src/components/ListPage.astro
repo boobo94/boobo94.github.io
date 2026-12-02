@@ -9,12 +9,13 @@ interface Props {
   description: string;
   posts: Post[];
   showCategories?: boolean;
+  robots?: string;
 }
 
-const { title, prompt, description, posts, showCategories = true } = Astro.props;
+const { title, prompt, description, posts, showCategories = true, robots } = Astro.props;
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} robots={robots}>
   <header class="term-panel list-header">
     <p class="prompt"><span class="sym">$</span>{prompt}</p>
     <h1 class="list-title">{title}</h1>
