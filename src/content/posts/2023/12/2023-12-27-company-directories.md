@@ -53,6 +53,14 @@ Whether you are researching startups, verifying a company, looking for leads, or
     <a href="https://demoanaf.ro/" target="_blank" rel="noopener noreferrer">DemoAnaf</a>
     <span>— A useful tool for checking fiscal and ANAF-related company information.</span>
   </li>
+  <li>
+    <a href="https://harta-firmelor.ro" target="_blank" rel="noopener noreferrer">Harta Firmelor</a>
+    <span>— One page with the whole story: up-to-date status, yearly financial statements, former addresses and names, Official Gazette documents, case files, and contracts with the state. Everything public about a company on a single page, with the source and freshness of each figure on display.</span>
+  </li>
+  <li>
+    <a href="https://www.builtin.ro/startups" target="_blank" rel="noopener noreferrer">BuiltinRO</a>
+    <span>— Discover what's being built in Romania and Moldova.</span>
+  </li>
 </ul>
 
 ## Why these directories are useful

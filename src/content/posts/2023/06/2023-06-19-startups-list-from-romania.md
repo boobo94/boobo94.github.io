@@ -149,6 +149,18 @@ In this article, we delve into the captivating landscape of Romanian startups, u
             "url": "https://veridion.com",
             "description": "Find any company by any criteria: products, materials, certifications and more.",
             "category": "Business, AI"
+        },
+        {
+            "name": "Harta Firmelor",
+            "url": "https://harta-firmelor.ro",
+            "description": "One page with the whole story: up-to-date status, yearly financial statements, former addresses and names, Official Gazette documents, case files, and contracts with the state. Everything public about a company on a single page — with the source and freshness of each figure on display.",
+            "category": "Business"
+        },
+        {
+            "name": "BuiltinRO",
+            "url": "https://www.builtin.ro/startups",
+            "description": "Discover what's being built in Romania and Moldova.",
+            "category": "Business"
         }
     ],
     "Civic": [
@@ -159,15 +171,15 @@ In this article, we delve into the captivating landscape of Romanian startups, u
             "category": "Civic"
         },
         {
-            "name": "De strajă"
-            "url": "https://destraja.ro/"
-            "description": "Tracks legislative bills in the Senate and the Chamber of Deputies and explain them in a way that’s easy for everyone to understand. Each bill is assigned a risk score, allowing you to quickly see what warrants your attention and where you can still intervene."
+            "name": "De strajă",
+            "url": "https://destraja.ro/",
+            "description": "Tracks legislative bills in the Senate and the Chamber of Deputies and explain them in a way that’s easy for everyone to understand. Each bill is assigned a risk score, allowing you to quickly see what warrants your attention and where you can still intervene.",
             "category": "Civic, Analytics"
         },
         {
-            "name": "De strajă"
-            "url": "https://bucuresti.help/"
-            "description": "This is a citizen initiative where people can submit reports to the authorities."
+            "name": "De strajă",
+            "url": "https://bucuresti.help/",
+            "description": "This is a citizen initiative where people can submit reports to the authorities.",
             "category": "Civic"
         },
     ],
