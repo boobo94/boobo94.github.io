@@ -67,7 +67,8 @@ In this article, we delve into the captivating landscape of Romanian startups, u
             "name": "Fimon",
             "url": "https://fimon.ro",
             "description": "Fimon is a precision farming startup, which helps farmers with disease, pest and weather alerts on their mobile phones for an increased crop health",
-            "category": "Agro"
+            "category": "Agro",
+            "active": false
         }
     ],
     "Audio": [
@@ -83,7 +84,8 @@ In this article, we delve into the captivating landscape of Romanian startups, u
             "name": "Drivegrade",
             "url": "https://drivegrade.eu",
             "description": "Evaluate the drivers behaviour.",
-            "category": "Auto"
+            "category": "Auto",
+            "active": false
         },
         {
             "name": "Oxid OS",
@@ -115,7 +117,8 @@ In this article, we delve into the captivating landscape of Romanian startups, u
             "name": "ProZi",
             "url": "https://prozi.ro",
             "description": "An online scheduling application for beauty saloons and dentists",
-            "category": "Booking"
+            "category": "Booking",
+            "active": false
         },
       
         {
@@ -208,7 +211,8 @@ In this article, we delve into the captivating landscape of Romanian startups, u
             "name": "Aprobare Facturi",
             "url": "https://www.aprobare-facturi.ro",
             "description": "We automate approval flows, digitize notices and ensure prices are correct.",
-            "category": "Docs, Invoices"
+            "category": "Docs, Invoices",
+            "active": false
         },
         {
             "name": "eContracte",
@@ -302,7 +306,8 @@ In this article, we delve into the captivating landscape of Romanian startups, u
             "name": "Xtrainer",
             "url": "https://xtrainer.fit",
             "description": "Individuals can easily browse through profiles, compare services, and make informed decisions.",
-            "category": "Health, Fitness"
+            "category": "Health, Fitness",
+            "active": false
         }
     ],
     "Food": [
@@ -324,7 +329,8 @@ In this article, we delve into the captivating landscape of Romanian startups, u
             "name": "Recicleo",
             "url": "https://recicleo.ro/",
             "description": "Save time and money with our smart solution: you place an order, we come to you with cargo bikes or mini-van, and you receive payment for PET, cans and bottles at your address.",
-            "category": "Green, SGR, Returo"
+            "category": "Green, SGR, Returo",
+            "active": false
         },
         {
             "name": "Reverse PET",
@@ -401,7 +407,8 @@ In this article, we delve into the captivating landscape of Romanian startups, u
             "name": "PotParca",
             "url": "https://potparca.ro/",
             "description": "Rent your private parking spot in the app, like Airbnb, but for parking.",
-            "category": "Parking, Rentals"
+            "category": "Parking, Rentals",
+            "active": false
         }
     ],
     "Security": [
@@ -441,7 +448,8 @@ In this article, we delve into the captivating landscape of Romanian startups, u
             "name": "LoyalXpert",
             "url": "https://www.loyalxpert.com",
             "description": "Aplicația de fidelizare a clienților. Crește loialitatea clienților prin stimularea achizițiilor repetate!",
-            "category": "Loyalty Program"
+            "category": "Loyalty Program",
+            "active": false
         }
     ],
     "Social-Media": [
@@ -463,13 +471,15 @@ In this article, we delve into the captivating landscape of Romanian startups, u
             "name": "Jogga App",
             "url": "https://jogga.app",
             "description": "Our goal is to bring players together to create unique experiences and new friends",
-            "category": "Sport"
+            "category": "Sport",
+            "active": false
         },
          {
             "name": "RezervaTeren",
             "url": "https://rezervateren.ro",
             "description": "Website for online booking for sports in Romania",
-            "category": "Sport"
+            "category": "Sport",
+            "active": false
         }
     ],
     "Tech": [
@@ -525,6 +535,7 @@ In this article, we delve into the captivating landscape of Romanian startups, u
 }
 </script>
 
+<!-- Startup link status last checked: 2026-12-10. Entries with "active": false have unreachable websites. -->
 <h2 style="margin-bottom:0.5rem">Startup Directory</h2>
 <p style="margin-top:0;color:#666">Browse Romanian startups by category or search instantly.</p>
 
@@ -629,6 +640,10 @@ In this article, we delve into the captivating landscape of Romanian startups, u
 .su-btn:hover {
   background: #1e40af;
 }
+  .su-card-inactive{opacity:.62; border-style:dashed;}
+  .su-card-inactive:hover{transform:none; box-shadow:var(--su-shadow); border-color:var(--su-border);}
+  .su-badge-inactive{background:#fef2f2; color:#b91c1c; border-color:#fecaca;}
+  .su-btn-off{background:#9ca3af; cursor:not-allowed; pointer-events:none;}
 </style>
 
 <script>
@@ -725,9 +740,11 @@ In this article, we delve into the captivating landscape of Romanian startups, u
       return;
     }
     grid.innerHTML = items.map(item=>{
+      const inactive = item.active === false;
       const name = highlight(item.name, state.query);
       const desc = highlight(item.description, state.query);
       const catBadge = `<span class="su-badge" title="Primary category">${item._category}</span>`;
+      const statusBadge = inactive ? `<span class="su-badge su-badge-inactive" title="This website is no longer reachable">Inactive</span>` : '';
       const subCats = (item.category || '')
         .split(',')
         .map(s=>s.trim())
@@ -735,13 +752,16 @@ In this article, we delve into the captivating landscape of Romanian startups, u
         .filter(s=>s !== item._category);
 
       const subBadges = subCats.map(s=>`<span class="su-badge" title="Tag">${s}</span>`).join('');
+      const link = inactive
+        ? `<span class="su-btn su-btn-off" aria-disabled="true">Site no longer available</span>`
+        : `<a class="su-btn" href="${item.url}" target="_blank" rel="noopener">Visit Website →</a>`;
 
       return `
-  <article class="su-card">
+  <article class="su-card${inactive ? ' su-card-inactive' : ''}">
     <h3>${item.name}</h3>
-    <div class="su-badges" aria-label="Badges">${catBadge}${subBadges}</div>
+    <div class="su-badges" aria-label="Badges">${catBadge}${statusBadge}${subBadges}</div>
     <p class="su-desc">${desc}</p>
-    <p><a class="su-btn" href="${item.url}" target="_blank" rel="noopener">Visit Website →</a></p>
+    <p>${link}</p>
   </article>
 `;
     }).join('');
